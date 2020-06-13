@@ -1,7 +1,10 @@
 # MEMBUAT FORMS
-1. Hal yang harus di lakukan yang pertama adalah membuat folder baru pada C:\xampp\htdocs 
-2. membuat kode HTML dan PHP:
-### 
+## 
+1.Hal yang harus di lakukan yang pertama adalah membuat folder baru pada C:\xampp\htdocs
+   ![](https://user-images.githubusercontent.com/62319241/84562671-76df8280-ad80-11ea-91b7-9d77521a5d2f.png)
+## 
+2. buka aplikasi edit text seperti sublime,notepad++, dll .
+3. membuat kode HTML dan PHP:
   `latihan 1:`
     membuat kode html
    ![](https://user-images.githubusercontent.com/62319241/84561318-9de48700-ad75-11ea-9fd6-66c7adc6b0ac.png)   
@@ -14,7 +17,7 @@
     simpan file dengan format `.php` pada folder yang sama dengan file html sebelumnya 
     ![](https://user-images.githubusercontent.com/62319241/84561343-ca000800-ad75-11ea-87a6-71217f1c446b.png) 
 ###  
-  `latihan 2 :` 
+   `latihan 2 :` 
     membuat kode html
    ![](https://user-images.githubusercontent.com/62319241/84561337-b359b100-ad75-11ea-9e07-df906ce6f58a.png)
     kemudian simpan file pada folder baru yang telah di buat.
@@ -25,10 +28,11 @@
    ![](https://user-images.githubusercontent.com/62319241/84561312-91602e80-ad75-11ea-95f8-32e0b77ee434.png)
    simpan file dengan format `.php` pada folder yang sama dengan file html sebelumnya .
    ![](https://user-images.githubusercontent.com/62319241/84561307-85746c80-ad75-11ea-85a0-382622d8cf0b.png)
-
-3. Buka Xampp, aktifkan Apache dan Mysql untuk mengkoneksikan dengan web browser.
+## 
+4. Buka Xampp, aktifkan Apache dan Mysql untuk mengkoneksikan dengan web browser.
   ![](https://user-images.githubusercontent.com/62319241/84561228-e0f22a80-ad74-11ea-9eb5-ec5731596405.png)
-4. Buka web browes untuk melihat hasilnya
+## 
+5. Buka web browes untuk melihat hasilnya
    `latihan 1`
    ketik http://localhost/latihan1/mhs.html maka akan muncul:
    ![](https://user-images.githubusercontent.com/62319241/84561254-17c84080-ad75-11ea-8a38-a9ecf1ce527c.png)
